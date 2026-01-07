@@ -1,0 +1,246 @@
+.Home {
+  display: flex;
+  align-items: center;
+  gap: 40px;              /* controls space BETWEEN */
+  padding: 240px 0;
+}
+
+.home-text {
+  flex: 1;                /* text takes 1 part */
+}
+
+.home-image {
+  flex: 1;                /* image takes 1 part */
+  display: flex;
+  justify-content: flex-end;
+}
+
+.home-image img {
+  width: 420px;           /* controlled size */
+  max-width: 100%;
+}
+
+.Home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  gap: 60px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Home h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #233348;
+  line-height: 1.2;
+  max-width: 420px;
+}
+
+.Home p {
+  font-size: 18px;
+  color: #7d7987;
+  line-height: 1.6;
+  max-width: 420px;
+  margin: 20px 0 0;
+}
+
+.Home img {
+  width: 500px;
+  max-width: 100%;
+}
+.Home button {
+  margin-top: 30px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #458ff6;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .Home {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .Home h1,
+  .Home p {
+    max-width: 100%;
+  }
+
+  .Home img {
+    width: 350px;
+  }
+}
+
+  .services {
+  padding: 80px 60px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.services h2 {
+  font-size: 36px;
+  color: #233348;
+}
+
+.services-desc {
+  max-width: 700px;
+  margin: 20px auto 60px;
+  color: #7d7987;
+  line-height: 1.6;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+ align-items: center;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 10px 30px;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.card img {
+  width: 50px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #233348;
+}
+
+.card p {
+  font-size: 15px;
+  color: #7d7987;
+  line-height: 1.5;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(44, 146, 229, 0.1);
+}
+
+.learn-btn {
+  margin-top: 60px;
+  padding: 14px 40px;
+  border-radius: 30px;
+  border: 1px solid #458ff6;
+  background: transparent;
+  color: #458ff6;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.learn-btn:hover {
+  background: #458ff6;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.lead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  gap: 60px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.lead h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #233348;
+  line-height: 1.2;
+  max-width: 420px;
+}
+
+.lead p {
+  font-size: 18px;
+  color: #7d7987;
+  line-height: 1.6;
+  max-width: 420px;
+  margin: 20px 0 0;
+}
+
+.lead img {
+  width: 500px;
+  max-width: 100%;
+}
+.lead button {
+  margin-top: 30px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #458ff6;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.download {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  gap: 60px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.download h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #233348;
+  line-height: 1.2;
+  max-width: 420px;
+}
+
+.download p {
+  font-size: 18px;
+  color: #7d7987;
+  line-height: 1.6;
+  max-width: 420px;
+  margin: 20px 0 0;
+}
+
+.download img {
+  width: 500px;
+  max-width: 100%;
+}
+.download button {
+  margin-top: 30px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #458ff6;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
